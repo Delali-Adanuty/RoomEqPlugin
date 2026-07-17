@@ -54,7 +54,9 @@ public:
 
 private:
     //==============================================================================
-    juce::dsp::Convolution convolver;
+    juce::dsp::Convolution convolver {
+        juce::dsp::Convolution::Latency(128)
+    };
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (AudioPluginAudioProcessor)
 };
