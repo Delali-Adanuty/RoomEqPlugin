@@ -121,7 +121,7 @@ void AudioPluginAudioProcessor::prepareToPlay(double sampleRate, int samplesPerB
         //Act as a dry passthrough
     }
 
-    int latencyInSamples =  convolver.getLatency() + 44;
+    int latencyInSamples =  convolver.getLatency() + 1024;
     setLatencySamples(latencyInSamples);
 }
 
